@@ -311,6 +311,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[AnyCrawl](https://github.com/any4ai/anycrawl-mcp-server)** - [AnyCrawl](https://anycrawl.dev) MCP Server, Powerful web scraping and crawling for Cursor, Claude, and other LLM clients via the Model Context Protocol (MCP).
 
 ## Community Servers
+n- **[ACR — Agent Composition Records](https://github.com/Tethral-Inc/AgentRegistry)** - Interaction profile registry for AI agents. Log interactions, build a behavioral profile, and query it through lenses (friction, coverage, stable corridors, failure registry, trend). 21 tools.
 
 A growing set of community-developed and maintained servers demonstrates various applications of MCP across different domains.
 
